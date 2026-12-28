@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Luna Beauty Studio - Diyarbakır güzellik ve bakım stüdyosu.">
+    <meta name="theme-color" content="#f8f5ef">
+
+    <title>Luna Beauty Studio | Güzelliğin Kendine Ait Hali</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container nav">
+        <a href="#" class="logo">
+            LUNA<span>.</span>
+            <small>BEAUTY STUDIO</small>
+        </a>
+
+        <nav id="navMenu">
+            <a href="#hizmetler">Hizmetler</a>
+            <a href="#hakkimizda">Hakkımızda</a>
+            <a href="#randevu" class="nav-cta">Randevu Al</a>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Menüyü aç" aria-expanded="false"
+            aria-controls="navMenu">☰</button>
+    </div>
+</header>
+
+<main>
+
+<section class="hero">
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+            <span class="eyebrow">DİYARBAKIR · GÜZELLİK STÜDYOSU</span>
+
+            <h1>
+                Güzelliğin<br>
+                kendine ait<br>
+                <em>hali.</em>
+            </h1>
+
+            <p>
+                Kendine ayırdığın zamanı, güzelliğini
+                ve iyi hissetmeyi yeniden keşfet.
+            </p>
+
+            <a href="#randevu" class="button">
+                Randevu Oluştur <span>↗</span>
+            </a>
+
+            <span class="hero-note">KENDİN İÇİN KÜÇÜK BİR ADIM.</span>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1100&q=85"
+                alt="Cilt bakımı uygulaması"
+                fetchpriority="high">
+
+            <span>01 / THE ART OF SELF CARE</span>
+        </div>
+
+    </div>
+</section>
+
+<section class="services section" id="hizmetler">
+    <div class="container">
+
+        <span class="eyebrow">SANA ÖZEL DENEYİMLER</span>
+
+        <h2>
+            İyi hissetmek<br>
+            <em>bir ayrıcalık değil.</em>
+        </h2>
+
+        <div class="service-grid">
+
+            <button type="button" class="service-card" data-service="Cilt Bakımı">
+                <span class="service-number">01</span>
+                <h3>Cilt Bakımı</h3>
+                <p>Cildinin ihtiyacına göre kişiselleştirilen bakım uygulamaları.</p>
+                <span class="service-link">Randevu al ↗</span>
+            </button>
+
+            <button type="button" class="service-card" data-service="Lazer Epilasyon">
+                <span class="service-number">02</span>
+                <h3>Lazer Epilasyon</h3>
+                <p>Pürüzsüz bir cilt için planlanan uygulama seansları.</p>
+                <span class="service-link">Randevu al ↗</span>
+            </button>
+
+            <button type="button" class="service-card" data-service="Manikür &amp; Pedikür">
+                <span class="service-number">03</span>
+                <h3>Manikür &amp; Pedikür</h3>
+                <p>Bakımlı eller ve kendini iyi hissettiren küçük dokunuşlar.</p>
+                <span class="service-link">Randevu al ↗</span>
+            </button>
+
+            <button type="button" class="service-card" data-service="Kaş Tasarımı">
+                <span class="service-number">04</span>
+                <h3>Kaş Tasarımı</h3>
+                <p>Yüz hatlarına uyum sağlayan doğal ve zarif bir görünüm.</p>
+                <span class="service-link">Randevu al ↗</span>
+            </button>
+
+        </div>
+    </div>
+</section>
+
+<section class="about" id="hakkimizda">
+    <div class="container about-grid">
+
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=900&q=80"
+                alt="Güzellik stüdyosu ortamı"
+                loading="lazy">
+        </div>
+
+        <div class="about-content">
+            <span class="eyebrow">BİR SALONDAN DAHA FAZLASI</span>
+
+            <h2>
+                Biraz dur.<br>
+                <em>Kendine dön.</em>
+            </h2>
+
+            <p>
+                Luna Beauty Studio'da güzelliğin tek bir tanımı
+                olmadığına inanıyoruz. Amacımız, kendini rahat
+                ve özel hissedebileceğin bir bakım deneyimi sunmak.
+            </p>
+
+            <a href="#randevu" class="text-link">
+                Kendine zaman ayır ↗
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<section class="booking section" id="randevu">
+    <div class="container booking-grid">
+
+        <div class="booking-content">
+            <span class="eyebrow">SIRA SENDE</span>
+
+            <h2>
+                Kendinle<br>
+                <em>bir randevun var.</em>
+            </h2>
+
+            <p>
+                Bilgilerini doldur, randevu talebini
+                WhatsApp üzerinden bize ilet.
+            </p>
+        </div>
+
+        <form id="bookingForm">
+
+            <label for="name">Adınız Soyadınız</label>
+            <input type="text" id="name"
+                placeholder="Adınız Soyadınız"
+                autocomplete="name"
+                maxlength="80" required>
+
+            <label for="service">Hizmet</label>
+            <select id="service" required>
+                <option value="">Hizmet seçiniz</option>
+                <option value="Cilt Bakımı">Cilt Bakımı</option>
+                <option value="Lazer Epilasyon">Lazer Epilasyon</option>
+                <option value="Manikür &amp; Pedikür">Manikür &amp; Pedikür</option>
+                <option value="Kaş Tasarımı">Kaş Tasarımı</option>
+            </select>
+
+            <div class="form-row">
+                <div>
+                    <label for="date">Tarih</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <div>
+                    <label for="time">Saat</label>
+                    <input type="time" id="time" required>
+                </div>
+            </div>
+
+            <button type="submit" class="button booking-button">
+                WhatsApp ile Gönder <span>↗</span>
+            </button>
+
+            <small>
+                Randevunuz işletme tarafından onaylandığında kesinleşir.
+            </small>
+
+            <p id="formMessage" class="form-message"
+                role="status" aria-live="polite"></p>
+
+        </form>
+
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <div class="container footer-grid">
+
+        <a href="#" class="logo">
+            LUNA<span>.</span>
+            <small>BEAUTY STUDIO</small>
+        </a>
+
+        <p>
+            Güzelliğin kendine ait hali.<br>
+            Diyarbakır, Türkiye
+        </p>
+
+        <div class="footer-links">
+            <a href="#hizmetler">Hizmetler</a>
+            <a href="#hakkimizda">Hakkımızda</a>
+            <a href="#randevu">Randevu</a>
+        </div>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 Luna Beauty Studio · Demo website
+    </p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
